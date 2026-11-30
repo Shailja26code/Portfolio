@@ -11,10 +11,11 @@ function AboutCard() {
             Hello Everyone, I am <span className="purple">Shailja Mishra </span>
             from <span className="purple"> INDIA.</span>
             <br />
-            I am currently getting trained as a software developer at Lexicon.
+            A Computer Science postgraduate with an MCA from Savitribai Phule Pune University, India.
             <br />
-            I have completed Masters in Computer Application in Computer Science at Pune University, INDIA.
+            I completed software development training at Lexicon, Sweden and worked as a Software Developer Intern at PinMeTo.
             <br />
+          
             <br />
             Apart from learning coding, some other activities that I love to do!
           </p>

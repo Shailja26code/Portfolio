@@ -19,33 +19,31 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I love programming. I am not perfect in it but being a quick learner, I can learn and excel quickly..
+              I enjoy programming, learning new technologies and solving problems.
               <br /> 
-              <br />I am fluent in classics like
+              <br />I have experience with
               <i>
-                <b className="purple"> HTML and CSS </b>
+                <b className="purple"> HTML, CSS, JavaScript and TypeScript </b>
               </i>
               <br />
               <br />
-              My field of Interest's are building new &nbsp;
+              My main area of interest is building user-friendly &nbsp;
               <i>
-                <b className="purple">Web Technologies and Products </b>
+                <b className="purple">web applications and digital products. </b>
               </i>
               <br />
               <br />
-              Now I am exploring and developing my knwoledge towards 
+              I have worked with 
               {" "}
-              <b className="purple">Node.js</b> and
+              <b className="purple">React.js</b> and
               <i>
                 <b className="purple">
                   {" "}
-                  Javascript Library and Framework
+                  Node.js
                 </b>
               </i>
-              &nbsp; like
-              <i>
-                <b className="purple"> React.js </b>
-              </i>
+              &nbsp; and I am always excited to improve my skills and explore new technologies.
+             
             </p>
           </Col>
           <Col md={4} className="myAvtar">
